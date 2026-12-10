@@ -1,0 +1,143 @@
+:root {
+  color-scheme: light;
+  font-family: "Atkinson Hyperlegible Next", system-ui, "Microsoft YaHei", sans-serif;
+  background: #f5f7fc;
+  color: #192945;
+  --border: #d7dfeb;
+  --subtle-text: #50617a;
+  --accent: #2053ba;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+
+.site-header-inner,
+.workspace {
+  width: min(100% - 48px, 1200px);
+  margin-inline: auto;
+}
+
+.site-header-inner {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-header strong {
+  font-size: 1.125rem;
+  letter-spacing: -.025em;
+}
+
+.version,
+.workspace-footer {
+  color: var(--subtle-text);
+  font-size: .875rem;
+}
+
+.workspace {
+  padding-block: 32px;
+}
+
+.workspace-header,
+.workspace-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.workspace-header {
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.25rem, 3.2vw, 1.85rem);
+  line-height: 1.2;
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 9px 14px;
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover:not(:disabled) {
+  background: #19459e;
+}
+
+button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.editor-shell {
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 22px rgb(25 41 69 / 6%);
+}
+
+.editor-shell > textarea {
+  display: block;
+  width: 100%;
+  min-height: 480px;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  color: inherit;
+  padding: 20px;
+  font: inherit;
+}
+
+.editor-shell > textarea[aria-hidden="true"] {
+  display: none;
+}
+
+.workspace-footer {
+  margin-top: 12px;
+  align-items: baseline;
+}
+
+.workspace-footer p {
+  margin: 0;
+}
+
+.workspace-footer a {
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+@media (max-width: 560px) {
+  .site-header-inner,
+  .workspace {
+    width: calc(100% - 24px);
+  }
+
+  .workspace {
+    padding-block: 20px;
+  }
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TinyMCE 在线编辑器</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./tinymce.min.js"></script>
+  <script defer src="./tinymce-resources.js"></script>
+  <script defer src="./editor.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <strong>TinyMCE</strong>
+      <span class="version">8.11.1</span>
+    </div>
+  </header>
+  <main class="workspace">
+    <div class="workspace-header">
+      <h1>在线富文本编辑器</h1>
+      <button id="download" type="button" disabled>下载 HTML</button>
+    </div>
+    <div class="editor-shell">
+      <textarea id="editor" aria-label="文档内容" placeholder="在这里开始写作…" disabled></textarea>
+    </div>
+    <div class="workspace-footer">
+      <p id="status" role="status">正在载入编辑器…</p>
+      <a href="./license.md">开源许可证</a>
+    </div>
+    <noscript>请启用 JavaScript 来使用编辑器。</noscript>
+  </main>
+</body>
+</html>
